@@ -1,0 +1,19 @@
+{
+  "name": "conventional-commits",
+  "version": "1.0.0",
+  "description": "Write clean Conventional Commits and generate changelog entries from your staged diff, with correct type, scope, and breaking-change footers.",
+  "author": {
+    "name": "Charles Obah",
+    "url": "https://github.com/covisualize"
+  },
+  "homepage": "https://github.com/covisualize/conventional-commits",
+  "repository": "https://github.com/covisualize/conventional-commits",
+  "license": "MIT",
+  "keywords": [
+    "conventional commits",
+    "conventional commit",
+    "commit convention",
+    "changelog from commits",
+    "semver commit"
+  ]
+}
